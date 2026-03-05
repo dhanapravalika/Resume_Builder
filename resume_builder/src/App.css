@@ -1,0 +1,108 @@
+body {
+  font-family: "Times New Roman", serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.layout {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.form-section {
+  width: 40%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.preview-section {
+  width: 50%;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  height: 70px;
+}
+
+button {
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.name {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.contact {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  border-bottom: 2px solid black;
+  padding-bottom: 3px;
+  margin-top: 15px;
+}
+
+.edu-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.right {
+  text-align: right;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.preview-section p {
+  font-size: 14px;
+}
+
+@media print {
+  .form-section {
+    display: none;
+  }
+
+  .preview-section {
+    width: 100%;
+  }
+}
